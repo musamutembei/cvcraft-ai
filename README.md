@@ -9,7 +9,7 @@ This project demonstrates clean UI design, mobile-first responsive development, 
 ## Live Demo
 
 Check out the live site here:  
-[CVCraft AI Landing Page](https://your-vercel-link.vercel.app/)
+[CVCraft AI Landing Page](https://cvcraft-ai-jet.vercel.app/)
 
 ---
 
